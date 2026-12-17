@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_primary">#0B0F14</color>
+    <color name="bg_surface">#141A22</color>
+    <color name="bg_surface_elevated">#1C2430</color>
+    <color name="border_subtle">#273242</color>
+
+    <color name="text_primary">#F0F4F8</color>
+    <color name="text_secondary">#9AA7B8</color>
+    <color name="text_muted">#6B7788</color>
+
+    <color name="accent_cyan">#38BDF8</color>
+    <color name="accent_cyan_dark">#0284C7</color>
+
+    <color name="status_active">#22C55E</color>
+    <color name="status_active_bg">#163322</color>
+
+    <color name="status_risk">#EF4444</color>
+    <color name="status_risk_bg">#38181B</color>
+
+    <color name="status_warn">#F59E0B</color>
+    <color name="status_warn_bg">#382914</color>
+</resources>

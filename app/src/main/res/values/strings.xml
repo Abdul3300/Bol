@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AppGuard Control</string>
+
+    <string name="accessibility_service_label">AppGuard Control Blocker</string>
+    <string name="accessibility_service_description">Monitors foreground app launches and immediately returns to Home when a user-blocked app attempts to open.</string>
+    <string name="vpn_service_label">AppGuard Local Firewall</string>
+    <string name="device_admin_description">Enables optional OS-level app suspension and hiding when Device Owner mode is activated via ADB.</string>
+
+    <string name="blocked_toast_message">Blocked by AppGuard Control</string>
+
+    <string name="pin_gate_title">AppGuard Control Locked</string>
+    <string name="pin_gate_subtitle">Enter 4-digit security PIN (default: 1234)</string>
+    <string name="pin_hint">4-digit PIN</string>
+    <string name="pin_unlock">Unlock</string>
+    <string name="pin_exit">Exit</string>
+    <string name="pin_invalid">Incorrect PIN. Try again.</string>
+
+    <string name="tab_apps">Apps</string>
+    <string name="tab_auditor">Control Auditor</string>
+    <string name="tab_settings">Settings</string>
+
+    <string name="search_hint">Filter by app name or package…</string>
+    <string name="include_system_apps">Show system apps</string>
+    <string name="blocked_label">Block</string>
+    <string name="hard_freeze_label">Hard Freeze</string>
+    <string name="app_info_action">App Info / Force Stop</string>
+</resources>
